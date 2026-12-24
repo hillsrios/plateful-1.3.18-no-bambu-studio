@@ -1,0 +1,4 @@
+name = "A1 com zonas proibidas"
+width = 256
+depth = 256
+keep_out = [[226, 224, 256, 256], [103, 0, 158, 3]]
